@@ -1,6 +1,6 @@
-img/sushi-*
-plano-completo.html
 pesquisa-*.md
 *.bak
 .build.py
 pesquisas.html
+.build-leve.py
+plano-completo.html
